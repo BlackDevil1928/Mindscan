@@ -1,0 +1,142 @@
+[
+    {
+        "merged": "com.mindscan.app-debug-57:/xml_network_security_config.xml.flat",
+        "source": "com.mindscan.app-main-59:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_fragment_app_usage.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/fragment_app_usage.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_fragment_dashboard.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/fragment_dashboard.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_ic_settings.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.mindscan.app-main-59:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_item_app_usage.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/item_app_usage.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_ic_history.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_badge_bg.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/badge_bg.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_ic_notification.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_ic_dashboard.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_fragment_history.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_activity_recommendations.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/activity_recommendations.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/navigation_nav_graph.xml.flat",
+        "source": "com.mindscan.app-main-59:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_activity_auth.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/activity_auth.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_ic_usage.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/ic_usage.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_score_progress_bar.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/score_progress_bar.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_fragment_settings.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_bottom_nav_selector.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/bottom_nav_selector.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_activity_splash.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/drawable_splash_glow.xml.flat",
+        "source": "com.mindscan.app-main-59:/drawable/splash_glow.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_item_history.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_fragment_login.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_activity_consent.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/activity_consent.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_fragment_register.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.mindscan.app-main-59:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mindscan.app-debug-57:/layout_activity_main.xml.flat",
+        "source": "com.mindscan.app-main-59:/layout/activity_main.xml"
+    }
+]

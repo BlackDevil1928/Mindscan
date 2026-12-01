@@ -1,0 +1,90 @@
+version: "3.9"
+
+# MindScan — Production Docker Compose
+#
+# Quick start:
+#   1. cd ml_service && python train_model.py   (generates model files)
+#   2. docker-compose up --build
+#
+# Services:
+#   MySQL    → localhost:3306
+#   ML       → http://localhost:8000   (/health, /predict, /version)
+#   Backend  → http://localhost:8080   (/api/auth/**, /api/stress/**)
+#
+# Android → set ApiClient.BASE_URL = "http://10.0.2.2:8080/" (emulator)
+#           or "http://<YOUR_PC_LAN_IP>:8080/" (real device)
+
+services:
+
+  mysql:
+    image: mysql:8.0
+    container_name: mindscan_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: mindscan_db
+      MYSQL_USER: mindscan
+      MYSQL_PASSWORD: mindscan123
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-umindscan", "-pmindscan123"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  ml-service:
+    build:
+      context: ./ml_service
+      dockerfile: Dockerfile
+    container_name: mindscan_ml
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount trained model files — run train_model.py first
+      - ./ml_service:/app
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 90s   # TensorFlow model loading takes time
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: mindscan_backend
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+      ml-service:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    environment:
+      # DB
+      DATABASE_URL: jdbc:mysql://mysql:3306/mindscan_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      DB_USERNAME: mindscan
+      DB_PASSWORD: mindscan123
+      # ML service — uses Docker service name
+      ML_SERVICE_URL: http://ml-service:8000
+      # JWT — CHANGE THIS in production
+      JWT_SECRET: bWluZHNjYW5fc3VwZXJfc2VjcmV0X2tleV8yMDI0X3Byb2R1Y3Rpb25fc2Vj
+      # Spring
+      SPRING_PROFILES_ACTIVE: docker
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/actuator/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+volumes:
+  mysql_data:
+    driver: local

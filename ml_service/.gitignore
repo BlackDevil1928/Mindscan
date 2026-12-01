@@ -1,0 +1,7 @@
+backend/src/main/resources/application.properties
+backend/target/
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+__pycache__/

@@ -1,0 +1,167 @@
+{
+  "version": "6.0.20260416",
+  "training_date": "2026-04-16",
+  "n_features": 15,
+  "feature_cols": [
+    "age",
+    "sleep_duration",
+    "quality_of_sleep",
+    "physical_activity_level",
+    "daily_steps",
+    "daily_screen_time_hours",
+    "mental_fatigue_score",
+    "phone_before_sleep_min",
+    "sleep_deficit",
+    "sleep_score",
+    "activity_score",
+    "stress_risk_index",
+    "fatigue_sleep_interaction",
+    "nightscreen_risk",
+    "digital_stress_ratio"
+  ],
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "ensemble_weights": {
+    "ANN": 0.12,
+    "GBM": 0.12,
+    "RF": 0.3,
+    "ExtraTrees": 0.08,
+    "XGBoost": 0.22,
+    "LightGBM": 0.16
+  },
+  "n_train": 12299,
+  "n_test": 3075,
+  "has_xgboost": true,
+  "has_lightgbm": true,
+  "synthetic_features": false,
+  "confidence_threshold": 0.4,
+  "label_split": "30/40/30 (wider Medium band)",
+  "class_weights": {
+    "Low": 1.0,
+    "Medium": 1.5,
+    "High": 1.0
+  },
+  "accuracy": {
+    "ANN": 0.876423,
+    "GBM": 0.883252,
+    "RF": 0.892033,
+    "ExtraTrees": 0.885854,
+    "XGBoost": 0.884228,
+    "LightGBM": 0.885203,
+    "Ensemble": 0.88748
+  },
+  "precision_macro": {
+    "ANN": 0.885978,
+    "GBM": 0.888423,
+    "RF": 0.893798,
+    "ExtraTrees": 0.886427,
+    "XGBoost": 0.890189,
+    "LightGBM": 0.886713,
+    "Ensemble": 0.891019
+  },
+  "recall_macro": {
+    "ANN": 0.874979,
+    "GBM": 0.884914,
+    "RF": 0.896295,
+    "ExtraTrees": 0.89205,
+    "XGBoost": 0.885275,
+    "LightGBM": 0.890153,
+    "Ensemble": 0.890243
+  },
+  "f1_macro": {
+    "ANN": 0.879563,
+    "GBM": 0.886556,
+    "RF": 0.894966,
+    "ExtraTrees": 0.888823,
+    "XGBoost": 0.887521,
+    "LightGBM": 0.88829,
+    "Ensemble": 0.890621
+  },
+  "roc_auc": {
+    "ANN": 0.977318,
+    "GBM": 0.976664,
+    "RF": 0.977694,
+    "ExtraTrees": 0.97879,
+    "XGBoost": 0.977508,
+    "LightGBM": 0.976637,
+    "Ensemble": 0.978518
+  },
+  "oc_loss": {
+    "ANN": 0.279759,
+    "GBM": 0.288369,
+    "RF": 0.261964,
+    "ExtraTrees": 0.266687,
+    "XGBoost": 0.269082,
+    "LightGBM": 0.285509,
+    "Ensemble": 0.255483
+  },
+  "regression": {
+    "ANN": {
+      "mae": 3.77561,
+      "mse": 117.365854,
+      "rmse": 10.833552,
+      "r2": 0.782656
+    },
+    "GBM": {
+      "mae": 3.502439,
+      "mse": 105.073171,
+      "rmse": 10.250521,
+      "r2": 0.80542
+    },
+    "RF": {
+      "mae": 3.239024,
+      "mse": 97.170732,
+      "rmse": 9.857522,
+      "r2": 0.820054
+    },
+    "ExtraTrees": {
+      "mae": 3.42439,
+      "mse": 102.731707,
+      "rmse": 10.135665,
+      "r2": 0.809756
+    },
+    "XGBoost": {
+      "mae": 3.473171,
+      "mse": 104.195122,
+      "rmse": 10.207601,
+      "r2": 0.807046
+    },
+    "LightGBM": {
+      "mae": 3.443902,
+      "mse": 103.317073,
+      "rmse": 10.164501,
+      "r2": 0.808672
+    },
+    "Ensemble": {
+      "mae": 3.37561,
+      "mse": 101.268293,
+      "rmse": 10.063215,
+      "r2": 0.812466
+    }
+  },
+  "ann_history": {
+    "epochs_trained": 195,
+    "best_val_loss": 0.2809,
+    "best_val_accuracy": 0.871545
+  },
+  "cross_validation": {
+    "model": "XGBoost",
+    "scores": [
+      0.885528,
+      0.873496,
+      0.88813,
+      0.878374,
+      0.892323
+    ],
+    "mean": 0.88357,
+    "std": 0.006778
+  },
+  "plots": {
+    "loss_accuracy_curves": "ann_loss_accuracy_curves.png",
+    "roc_curves": "roc_curves.png",
+    "feature_importances": "feature_importances.png"
+  }
+}
